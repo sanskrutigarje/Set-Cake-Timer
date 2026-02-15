@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Cute Cake Timer 🍰</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- html2canvas for result card download -->
+  <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+</head>
+<body>
+
+<div class="container">
+
+  <h1>🍰 Cake Timer</h1>
+
+  <!-- Cake Selection -->
+  <select id="cakeSelect" onchange="setCakeTime()">
+    <option value="">🎂 Select Cake Type</option>
+    <option value="Chocolate Cake">Chocolate Cake</option>
+    <option value="Red Velvet">Red Velvet</option>
+    <option value="Cheesecake">Cheesecake</option>
+    <option value="Cupcakes">Cupcakes</option>
+    <option value="Brownies">Brownies</option>
+  </select>
+
+  <!-- Timer -->
+  <div id="time">00:00</div>
+
+  <!-- Buttons -->
+  <div class="buttons">
+    <button onclick="startTimer()">Start</button>
+    <button onclick="pauseTimer()">Pause</button>
+    <button onclick="resetTimer()">Reset</button>
+  </div>
+
+  <!-- Streak -->
+  <p class="streak">🔥 Baking Streak: <span id="streak">0</span> days</p>
+
+  <!-- Result Card -->
+  <div id="resultCard">
+    <h2>🍰 Cake Baked Successfully!</h2>
+    <p>🎂 Cake: <span id="resultCake"></span></p>
+    <p>⏱ Time: <span id="resultTime"></span> mins</p>
+    <p>🔥 Baking Streak: <span id="resultStreak"></span> days</p>
+    <p>💖 Made with love</p>
+  </div>
+
+  <button id="downloadBtn" onclick="downloadCard()">Download Result 🍰</button>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
